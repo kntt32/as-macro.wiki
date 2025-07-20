@@ -47,3 +47,14 @@ pub fn main() {
     write(fd, msg, len);
 };
 ```
+
+## 🔍MIPSアセンブラのASMACROとの関連性
+MIPSアセンブラのASMACROとは、
+```
+asmacro LOAD_CONST, reg, val
+    li \reg, \val
+endasm
+```
+みたいにしてマクロを定義できる機能です。(by ChatGPT、未検証)
+
+asmacroで検索をかけたところ、たまたま見つけたものです。似たような機能で偶然似たような名前ですが、全く無関係です。
