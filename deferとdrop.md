@@ -12,5 +12,6 @@ impl Vec(i32);
 };// vec was dropped here automatically
 ```
 この例では、`Vec_i32`型のオブジェクトを`defer`付きで定義しているため、スコープの終わりで自動的に`drop`マクロが呼ばれ、リソースが解放されます。
+`drop`マクロはLIFO(Last in First out)で呼ばれます。
 
 リソースの回収が必要で、寿命が明確なオブジェクトには、この機能を積極的に使うべきです。
