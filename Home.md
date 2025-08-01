@@ -37,17 +37,7 @@ as-macroはx64アセンブラを使いこなし、x64機械語について**バ�
 ```
 import std.io;
 
-static string: [char; 20] = "Hello, World!\n";
-
 pub fn main() {
-    let fd: i64@rdi;// writeの第1引数: 出力先ファイルディスクプリタ
-    let msg: *char@rsi;// 第2引数: 出力文字列へのポインタ
-    let len: i64@rdx;// 第3引数: 出力文字数
-
-    fd = STDOUT;
-    msg =& string;// 先頭アドレスのロード
-    len = 14;
-
-    write(fd, msg, len);// システムコール
+    println("Hello, World!");
 };
 ```
