@@ -35,6 +35,7 @@ as-macroはx64アセンブラを使いこなし、x64機械語について**バ�
 
 ## 🧑‍💻サンプルコード
 ```
+import std;
 import std.io;
 
 pub fn main() {
