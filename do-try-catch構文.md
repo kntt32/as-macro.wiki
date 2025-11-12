@@ -6,11 +6,11 @@ let flag: bool@auto;
 let error: u32@auto = 0;
 
 do(flag.eq(error, 0)) {// 変数errorが0であるとき、エラーが発生していないとする
-    println!("Hello, Do!");
+    println("Hello, Do!");
     try error = 1;// error occur
-    println!("unreachable");
+    println("unreachable");
 }catch {
-    println!("Hello, Catch!");
+    println("Hello, Catch!");
     print("error code: ");
     printfln(error);
 };
